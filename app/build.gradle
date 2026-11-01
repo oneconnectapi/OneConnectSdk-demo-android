@@ -14,7 +14,6 @@ android {
         versionCode 1
         versionName "1.0"
 
-
         multiDexEnabled true
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
@@ -25,7 +24,6 @@ android {
 
     buildTypes {
         release {
-
             lintOptions {
                 disable 'MissingTranslation'
                 checkReleaseBuilds false
@@ -40,9 +38,10 @@ android {
             shrinkResources false
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-
         }
+
         debug {
+
         }
     }
     compileOptions {
@@ -72,8 +71,14 @@ dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
 
     // OneConnect Implementation
-    implementation 'com.github.oneconnectapi:OneConnectLib:v1.1.76'
+    implementation 'com.github.oneconnectapi:OneConnectLib:v1.2.3'
     // OneConnect Implementation
+
+    //Admob
+    implementation("com.google.android.gms:play-services-ads:24.4.0")
+
+    //NowCrypto
+    implementation 'com.github.nowcrypto-io:nowcrypto-android-sdk:1.0.1'
 
     implementation "androidx.core:core-splashscreen:1.2.0"
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"

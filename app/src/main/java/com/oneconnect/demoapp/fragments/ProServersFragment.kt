@@ -7,6 +7,7 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.TextView
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -35,6 +36,7 @@ class ProServersFragment : Fragment() {
     ): View {
         val view = inflater.inflate(R.layout.fragment_free_servers, container, false)
         val recyclerView = view.findViewById<RecyclerView>(R.id.recyclerServers)
+        val tvNoServers = view.findViewById<TextView>(R.id.tvNoServers)
 
         recyclerView.layoutManager = LinearLayoutManager(requireContext())
 
@@ -47,6 +49,11 @@ class ProServersFragment : Fragment() {
                 requireActivity().finish()
             }
             recyclerView.adapter = adapter
+        }
+
+        if (servers == null || servers!!.isEmpty()) {
+            tvNoServers.visibility = View.VISIBLE
+            recyclerView.visibility = View.GONE
         }
 
         return view

@@ -17,7 +17,7 @@ class FreeServerAdapter(
     inner class ServerViewHolder(val binding: ItemFreeServerBinding) :
         RecyclerView.ViewHolder(binding.root) {
         fun bind(server: OneConnectServer) {
-            binding.tvServerName.text = server.serverName
+            binding.tvServerName.text = server.country
             Glide.with(binding.ivFlag.context)
                 .load(server.flagUrl)
                 .placeholder(R.drawable.logo)

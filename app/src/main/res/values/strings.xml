@@ -5,5 +5,7 @@
     <string name="default_upload_speed">0.0 MB/s ▲</string>
     <string name="download_speed">▼ %1$s</string>
     <string name="upload_speed">%1$s ▲</string>
+    <string name="free_version">Free Version</string>
+    <string name="upgrade_to_premium">Upgrade to Premium</string>
 
 </resources>

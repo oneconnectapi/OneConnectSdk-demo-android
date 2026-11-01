@@ -28,6 +28,17 @@
             android:textSize="26sp"
             android:textStyle="bold" />
 
+        <TextView
+            android:id="@+id/tvVersion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:text="@string/free_version"
+            android:textColor="#C8C8C8"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/btnServerList"
             android:layout_width="280dp"
@@ -166,15 +177,27 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <com.google.android.material.textview.MaterialTextView
-            android:layout_width="match_parent"
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUpgrade"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:textColor="@color/textColor"
+            android:text="@string/upgrade_to_premium"
+            android:paddingVertical="8dp"
+            android:paddingHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:textColor="#000"
+            app:iconTint="#000"
             android:layout_gravity="center"
-            android:gravity="center"
-            android:textSize="18sp"
-            android:text="Place your ad here"/>
+            app:backgroundTint="#FFD700"
+            app:icon="@drawable/ic_crown"
+            app:iconGravity="textStart"
+            app:iconPadding="12dp" />
+
+        <FrameLayout
+            android:id="@+id/adContainer"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp" />
 
         <com.google.android.material.textview.MaterialTextView
             android:layout_width="match_parent"
